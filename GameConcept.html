@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Tugma Effekt</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #001f3f, #003366);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .btn {
+      background: #00bfff;
+      color: white;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: 600;
+      box-shadow: 0 6px #0077aa;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #1ec8ff;
+      box-shadow: 0 4px #006699;
+      transform: translateY(2px);
+    }
+
+    .btn:active {
+      background: #00a0d1;
+      box-shadow: 0 1px #004466;
+      transform: translateY(5px);
+    }
+  </style>
+</head>
+<body>
+  <button class="btn">Bos!</button>
+</body>
+</html>
